@@ -1,0 +1,127 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #10172a, #243b68);
+  font-family: Arial, sans-serif;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: rgb(245, 147, 147);
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-logo {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  border-radius: 16px;
+  background: #3158d8;
+  color: rgb(185, 94, 94);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.login-header h1 {
+  margin-bottom: 8px;
+  color: #17213b;
+  font-size: 27px;
+}
+
+.login-header p {
+  color: #777;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #26334d;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #416bd4;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: #000000;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #3158d8;
+  box-shadow: 0 0 0 3px rgba(49, 88, 216, 0.1);
+}
+
+.login-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #3158d8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background: #2445b5;
+}
+
+.login-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #d62828;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.success-message {
+  color: #16803c;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.login-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+}
+.login-footer a {
+  color: #3158d8;
+  font-weight: bold;
+  text-decoration: none;
+}

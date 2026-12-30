@@ -1,0 +1,119 @@
+
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #10172a, #243b68);
+  font-family: Arial, sans-serif;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.register-logo {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  background: #3158d8;
+  color: white;
+  border-radius: 14px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.register-header h1 {
+  color: #17213b;
+  margin-bottom: 8px;
+}
+
+.register-header p {
+  color: #8991a3;
+  font-size: 14px;
+}
+
+.register-group {
+  margin-bottom: 16px;
+}
+
+.register-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #26334d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.register-group input,
+.register-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5dbea;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #26334d;
+  font-size: 14px;
+}
+
+.register-group input:focus,
+.register-group select:focus {
+  border-color: #3158d8;
+  box-shadow: 0 0 0 3px rgba(49, 88, 216, 0.1);
+}
+
+.register-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  background: #3158d8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-button:hover {
+  background: #2445b5;
+}
+
+.register-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.register-error {
+  color: #d62828;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.register-footer {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+  color: #777;
+}
+
+.register-footer a {
+  color: #3158d8;
+  font-weight: bold;
+  text-decoration: none;
+}
