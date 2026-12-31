@@ -42,7 +42,7 @@ function CandidateRegistration() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/candidates/register",
+        "https://ai-recruitment-management-3.onrender.com/api/candidates/register",
         {
           method: "POST",
           headers: {
