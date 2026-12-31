@@ -17,7 +17,7 @@ function CandidateList() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/candidates",
+        "https://ai-recruitment-management-3.onrender.com/api/candidates",
         {
           method: "GET",
           headers: {
